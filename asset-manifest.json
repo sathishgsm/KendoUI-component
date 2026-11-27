@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.69cff74a.css",
+    "main.css": "/static/css/main.44dcbea2.css",
     "main.js": "/static/js/main.0611c92d.js",
     "static/media/Inter-Medium.svg": "/static/media/Inter-Medium.63a67416dfc1aac060a3.svg",
     "static/media/Inter-SemiBold.svg": "/static/media/Inter-SemiBold.85695461682e28ec45ed.svg",
@@ -42,11 +42,11 @@
     "static/media/down-arrow.svg": "/static/media/down-arrow.bd6a5d9c54ccee0c83c5.svg",
     "static/media/left-arrow.svg": "/static/media/left-arrow.f5038f39c08efd83d6e9.svg",
     "static/media/dropdownBtton-arrow.svg": "/static/media/dropdownBtton-arrow.dba01024f667cfba46e3.svg",
-    "main.69cff74a.css.map": "/static/css/main.69cff74a.css.map",
+    "main.44dcbea2.css.map": "/static/css/main.44dcbea2.css.map",
     "main.0611c92d.js.map": "/static/js/main.0611c92d.js.map"
   },
   "entrypoints": [
-    "static/css/main.69cff74a.css",
+    "static/css/main.44dcbea2.css",
     "static/js/main.0611c92d.js"
   ]
 }
