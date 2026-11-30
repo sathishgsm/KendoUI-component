@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.d6b2cf82.css",
-    "main.js": "/static/js/main.70920329.js",
+    "main.css": "/static/css/main.e0e91f92.css",
+    "main.js": "/static/js/main.5d148d8d.js",
     "static/media/Inter-Medium.svg": "/static/media/Inter-Medium.63a67416dfc1aac060a3.svg",
     "static/media/Inter-SemiBold.svg": "/static/media/Inter-SemiBold.85695461682e28ec45ed.svg",
     "static/media/Inter-Bold.svg": "/static/media/Inter-Bold.21bf647c7aeb4f022437.svg",
@@ -42,11 +42,11 @@
     "static/media/down-arrow.svg": "/static/media/down-arrow.bd6a5d9c54ccee0c83c5.svg",
     "static/media/left-arrow.svg": "/static/media/left-arrow.f5038f39c08efd83d6e9.svg",
     "static/media/dropdownBtton-arrow.svg": "/static/media/dropdownBtton-arrow.dba01024f667cfba46e3.svg",
-    "main.d6b2cf82.css.map": "/static/css/main.d6b2cf82.css.map",
-    "main.70920329.js.map": "/static/js/main.70920329.js.map"
+    "main.e0e91f92.css.map": "/static/css/main.e0e91f92.css.map",
+    "main.5d148d8d.js.map": "/static/js/main.5d148d8d.js.map"
   },
   "entrypoints": [
-    "static/css/main.d6b2cf82.css",
-    "static/js/main.70920329.js"
+    "static/css/main.e0e91f92.css",
+    "static/js/main.5d148d8d.js"
   ]
 }
